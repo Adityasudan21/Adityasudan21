@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Aditya Sudan 👋</h1>
 
-<h3 align="center">Software Engineer @ Amdocs | Backend & Full-Stack Developer | Building Orchestro</h3>
+<h3 align="center">Software Engineer @ Amdocs | Backend Focused Full-Stack Developer</h3>
 
 <p align="center">
   <a href="https://orchestro.co.in"><img src="https://img.shields.io/badge/🚀_Live_Project-Orchestro-FF6B00?style=for-the-badge" /></a>
@@ -90,25 +90,12 @@ Software Engineer at **Amdocs** (2+ yrs) with production experience in **Java 21
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adityasudan21&show_icons=true&theme=radical&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adityasudan21&theme=radical&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityasudan21&layout=compact&theme=radical&hide_border=true" height="165"/>
-</p>
-
----
-
 ### 📫 Reach Me
 
 <p align="center">
   <a href="mailto:adityasudan21@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/Adityasudan21"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://leetcode.com/u/adityasudan21/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 </p>
 
 <p align="center"><i>Open to SDE-1 / Backend / Full-Stack opportunities in Gurugram, Bangalore & Hyderabad 🚀</i></p>
